@@ -1,0 +1,50 @@
+{
+  "home": {
+    "title": "Bienvenido",
+    "description": "Esta es una plantilla mínima de Next.js con Tailwind e i18n."
+  },
+  "banner": {
+    "title": "Construye más rápido con nuestro Starter",
+    "subtitle": "Una plantilla ligera de Next.js con i18n, Tailwind y layout básico para iniciar tus proyectos.",
+    "ctaLabel": "Comenzar"
+  },
+  "common": {
+    "navigation": {
+      "home": "Inicio",
+      "contact": "Contacto"
+    }
+  },
+  "cards": {
+    "title": "Destacados",
+    "subtitle": "Algunas tarjetas con diseño para comprobar utilidades y estados hover de Tailwind.",
+    "learnMore": "Ver más",
+    "items": [
+      { "title": "Configuración rápida", "desc": "Empieza en minutos con App Router limpio, Tailwind e i18n listo." },
+      { "title": "Tipado estricto", "desc": "TypeScript primero, configs estrictas, alias de rutas y diccionarios tipados." },
+      { "title": "Internacional", "desc": "Rutas y diccionarios localizados para EN/ES desde el inicio." },
+      { "title": "Accesible", "desc": "Componentes semánticos y acciones enfocables para empezar bien." },
+      { "title": "Rendimiento", "desc": "Base moderna con Next.js 14, code-splitting y middleware para edge." },
+      { "title": "Personalizable", "desc": "Ajusta estilos y estructura rápidamente con utilidades Tailwind." }
+    ]
+  },
+  "reviews": {
+    "title": "Reseñas",
+    "subtitle": "Qué dicen los creadores sobre este starter.",
+    "items": [
+      { "name": "Alex Rivera", "role": "Fundador, Arc Labs", "quote": "Este starter nos ahorró días. El setup de i18n y Tailwind es limpio y fácil de extender.", "rating": 5 },
+      { "name": "Sam Lee", "role": "Frontend Engineer", "quote": "Me encanta la estructura. Layouts claros y el mínimo boilerplate para construir.", "rating": 5 },
+      { "name": "Pat Gomez", "role": "Product Designer", "quote": "Buenos valores por defecto y una UI con buen gusto. Base perfecta para prototipos rápidos.", "rating": 4 }
+    ]
+  },
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "Envíanos un mensaje y te responderemos pronto.",
+    "form": {
+      "name": "Tu nombre",
+      "email": "Tu correo",
+      "message": "Tu mensaje",
+      "submit": "Enviar mensaje",
+      "success": "¡Gracias! Tu mensaje ha sido enviado."
+    }
+  }
+}

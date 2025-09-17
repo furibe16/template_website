@@ -1,0 +1,50 @@
+{
+  "home": {
+    "title": "Welcome",
+    "description": "This is a minimal Next.js template with Tailwind and i18n."
+  },
+  "banner": {
+    "title": "Build Faster with Our Starter",
+    "subtitle": "A lightweight Next.js template with i18n, Tailwind, and basic layout to kickstart your projects.",
+    "ctaLabel": "Get Started"
+  },
+  "common": {
+    "navigation": {
+      "home": "Home",
+      "contact": "Contact"
+    }
+  },
+  "cards": {
+    "title": "Featured Highlights",
+    "subtitle": "A few design-forward cards to verify Tailwind utilities and hover states.",
+    "learnMore": "Learn more",
+    "items": [
+      { "title": "Speedy Setup", "desc": "Start building in minutes with a clean app router, Tailwind and i18n ready." },
+      { "title": "Type-Safe", "desc": "TypeScript-first with strict configs, path aliases, and typed dictionaries." },
+      { "title": "International", "desc": "Localized routes and dictionaries for EN/ES out of the box." },
+      { "title": "Accessible", "desc": "Semantic components and focusable actions to get you started right." },
+      { "title": "Performant", "desc": "Modern Next.js 14 baseline with code-splitting and edge-ready middleware." },
+      { "title": "Customizable", "desc": "Tweak styles and structure quickly with Tailwind utilities." }
+    ]
+  },
+  "reviews": {
+    "title": "Reviews",
+    "subtitle": "What makers say about this starter.",
+    "items": [
+      { "name": "Alex Rivera", "role": "Founder, Arc Labs", "quote": "This starter saved us days. The i18n and Tailwind setup is clean and easy to extend.", "rating": 5 },
+      { "name": "Sam Lee", "role": "Frontend Engineer", "quote": "Love the structure. Clear layouts and minimal boilerplate to build on.", "rating": 5 },
+      { "name": "Pat Gomez", "role": "Product Designer", "quote": "Great defaults and tasteful UI. Perfect base for quick prototypes.", "rating": 4 }
+    ]
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Send us a message and we'll get back to you soon.",
+    "form": {
+      "name": "Your name",
+      "email": "Your email",
+      "message": "Your message",
+      "submit": "Send message",
+      "success": "Thanks! Your message has been sent."
+    }
+  }
+}
